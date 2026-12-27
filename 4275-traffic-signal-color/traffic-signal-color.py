@@ -4,7 +4,7 @@ class Solution:
             return "Green"
         elif timer == 30:
             return "Orange"
-        elif timer > 30 and timer <= 90:
+        elif 30 < timer <= 90:
             return "Red"
         else:
             return "Invalid"
